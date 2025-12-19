@@ -1,0 +1,11 @@
+Term,Definition,Domain,Status,Owner
+NDA,New Drug Application,Regulatory,Approved,RegTeam
+API,Active Pharmaceutical Ingredient,Manufacturing,Approved,MfgTeam
+HCP,Health Care Professional,Commercial,Approved,CommTeam
+AE,Adverse Event,Pharmacovigilance,Approved,SafetyTeam
+CRO,Contract Research Organization,Clinical,In Review,ClinOps
+GMP,Good Manufacturing Practice,Manufacturing,Approved,QualityTeam
+SOP,Standard Operating Procedure,Regulatory,Draft,Compliance
+KPI,Key Performance Indicator,Commercial,Approved,Strategy
+RMP,Risk Management Plan,Pharmacovigilance,Approved,SafetyTeam
+CTMS,Clinical Trial Management System,Clinical,Approved,ClinIT
